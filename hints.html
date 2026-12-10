@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>次回へのヒント | 情報Ⅰ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="hints">
+  <main class="page-shell">
+    <nav class="top-nav" aria-label="ページナビゲーション">
+      <a href="index.html">ポータル</a>
+      <span>4 / 4 次回へのヒント</span>
+    </nav>
+    <article class="content-card hint-page">
+      <p class="eyebrow">SECRET MISSION / 出題ルールを解読せよ</p>
+      <h1>次のテストを、<br>自分で予想してみよう。</h1>
+      <p class="hint-lead">今回の平均点は40点弱。でも、問題の傾向をつかんで対策すれば解けるように作っています。これまでのテストに、次回への手がかりが隠れています。</p>
+
+      <section class="evidence-panel">
+        <h2>まずは証拠集め</h2>
+        <ol>
+          <li>これまで3回分のテストを、もう一度解き直す。</li>
+          <li>わからなかった問題は、正解や出典を自分で調べる。</li>
+          <li>過年度の問題と今年度の問題を比べ、単元や出題元に偏りがないか調べる。</li>
+          <li>「何が出たか」だけでなく、「どんな選び方で出題されたか」を考える。</li>
+        </ol>
+        <p>問題の多くは「ITパスポート」の過去問題につながります。教科書の用語集だけでなく、実際の問題に当たってみよう。</p>
+      </section>
+
+      <section class="mission-section" aria-labelledby="missionTitle">
+        <h2 id="missionTitle">推理ミッション</h2>
+        <p>答えを選んで「推理を確定」を押してみよう。</p>
+
+        <form class="quiz-card" data-quiz data-answer="pattern">
+          <fieldset>
+            <legend><span>MISSION 01</span> 過去問を手に入れた。次にやるべき分析は？</legend>
+            <label><input type="radio" name="mission1" value="memorize"> 前回出た問題の答えを、そのまま暗記する。</label>
+            <label><input type="radio" name="mission1" value="pattern"> 出題元や範囲の偏りを比べて、先生の選び方を考える。</label>
+            <label><input type="radio" name="mission1" value="skip"> 前のテストは見ずに、新しい用語だけ覚える。</label>
+            <button class="secondary-button" type="submit">推理を確定</button>
+            <p class="quiz-feedback" data-quiz-feedback aria-live="polite" hidden></p>
+          </fieldset>
+        </form>
+
+        <form class="quiz-card" data-quiz data-answer="coverage">
+          <fieldset>
+            <legend><span>MISSION 02</span> テストの問題は、どう選ばれている？</legend>
+            <label><input type="radio" name="mission2" value="latest"> 最新年度の問題だけから出す。</label>
+            <label><input type="radio" name="mission2" value="coverage"> 最新のITパスポートを中心に、教科書の範囲を広くカバー。足りない分は過年度や別の試験からも選ぶ。</label>
+            <label><input type="radio" name="mission2" value="glossary"> 教科書の用語集から順番に出す。</label>
+            <button class="secondary-button" type="submit">推理を確定</button>
+            <p class="quiz-feedback" data-quiz-feedback aria-live="polite" hidden></p>
+          </fieldset>
+        </form>
+
+        <form class="quiz-card" data-quiz data-answer="verify">
+          <fieldset>
+            <legend><span>MISSION 03</span> 友達から「この答えが出る」と聞いた。どうする？</legend>
+            <label><input type="radio" name="mission3" value="trust"> 仲のいい友達が言うなら、そのまま信じる。</label>
+            <label><input type="radio" name="mission3" value="reject"> うわさは全部あてにならないので、何も調べない。</label>
+            <label><input type="radio" name="mission3" value="verify"> 情報の出どころや根拠を、自分でも確かめる。</label>
+            <button class="secondary-button" type="submit">推理を確定</button>
+            <p class="quiz-feedback" data-quiz-feedback aria-live="polite" hidden></p>
+          </fieldset>
+        </form>
+      </section>
+
+      <div data-final-reveal hidden>
+        <section class="rule-section">
+          <h2>先生の出題ルール、答え合わせ</h2>
+          <ul class="rule-list">
+            <li>問題はできるだけ「ITパスポート」の過去問題から選ぶ。</li>
+            <li>できるだけ最新年度（今なら令和8年度）の問題を使う。授業で扱った内容から少し遠くても、関連があれば候補にする。</li>
+            <li>教科書の単元・項目を、できる限り広くカバーする。</li>
+            <li>最新年度の問題だけでは足りない範囲は、過年度の問題から補う。</li>
+            <li>それでも出てこない大切な用語は、基本情報技術者試験や応用情報技術者試験などから選ぶ。</li>
+          </ul>
+          <p>「知らない言葉が多いな」と思った問題、検索したら令和8年度の問題だったりしなかった？ルールを見つける力は、大学の試験でも役に立ちます。</p>
+        </section>
+
+        <section class="share-panel">
+          <p class="eyebrow">BONUS / 情報との付き合い方</p>
+          <h2>この場所をシェアする？しない？</h2>
+          <p>ここを見つけた人は、案内に沿って進めてきた人だと思います。ここで知ったことを周りと共有するかは、みなさんに任せます。過去問を共有して一緒に学ぶのも、ひとつの方法です。</p>
+          <p>ただし、誰かから教えてもらった勉強法や答えも、いつも正しいとは限りません。悪意がなくても、思い込みや勘違いで間違った情報が広がることがあります。信頼している人からの話でも、出どころや根拠を自分で確かめる習慣をつけよう。大学や社会では、自分で情報の正しさを判断する場面が増えていきます。</p>
+        </section>
+
+        <section class="final-hint">
+          <p class="eyebrow">LAST CLUE</p>
+          <h2>「ITパスポートだけ勉強すれば100点」……かな？</h2>
+          <p>ITパスポートの問題を勉強すれば、何も知らない状態より点数は上がるはず。でも、それだけでは100点にはなりません。</p>
+          <p><strong>これ自体が、最後のヒント。</strong>実際の過去問を手に入れて、「次はどんな問題が出そうか」を自分で考えてみよう。学年末考査、頑張って！</p>
+        </section>
+
+        <div class="nav-actions">
+          <a class="secondary-button" href="survey.html">前へ</a>
+          <a class="primary-button" href="index.html">最初に戻る</a>
+        </div>
+      </div>
+    </article>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
