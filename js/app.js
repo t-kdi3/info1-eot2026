@@ -65,6 +65,7 @@ const miniToggle = document.querySelector("[data-mini-toggle]");
 if (miniToggle && youtubeFrame) {
   miniToggle.addEventListener("click", () => {
     const isMini = youtubeFrame.classList.toggle("is-mini");
+    document.body.classList.toggle("has-mini-player", isMini);
     miniToggle.setAttribute("aria-pressed", String(isMini));
     miniToggle.textContent = isMini
       ? "通常サイズに戻す"
@@ -76,6 +77,7 @@ if (["report", "survey", "hints"].includes(page) && embedUrl) {
   const floatingPlayer = document.createElement("aside");
   floatingPlayer.className = "floating-player";
   floatingPlayer.setAttribute("aria-label", "動画をミニ表示");
+  document.body.classList.add("has-floating-player");
   floatingPlayer.innerHTML = `
     <div class="floating-player-heading">
       <strong>先生が解いてみた動画</strong>
@@ -93,6 +95,7 @@ if (["report", "survey", "hints"].includes(page) && embedUrl) {
 
   floatingPlayer.querySelector("[data-floating-close]").addEventListener("click", () => {
     floatingPlayer.remove();
+    document.body.classList.remove("has-floating-player");
   });
 }
 
