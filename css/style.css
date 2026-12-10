@@ -208,10 +208,20 @@ h1, h2, p { margin-top: 0; }
 
 .survey-complete {
   width: 100%;
+  min-height: 48px;
   margin-top: 12px;
+  padding: 0 20px;
   border: 0;
+  border-radius: 12px;
+  color: #fff;
+  background: var(--blue);
+  font: inherit;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(49, 91, 234, 0.22);
   cursor: pointer;
 }
+
+.survey-complete:hover { background: var(--blue-dark); }
 
 .notice-list {
   display: grid;
